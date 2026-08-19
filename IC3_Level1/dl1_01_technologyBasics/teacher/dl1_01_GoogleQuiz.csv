@@ -1,0 +1,26 @@
+Question,Option A,Option B,Option C,Option D,Correct Answer,Points
+A web browser is best described as a program that does what?,Is the same thing as the Internet,Retrieves and presents information from the World Wide Web,Is a search engine like Google,Manages the computer's hardware,B,1
+Single Sign-On (SSO) means you can do what?,Log in once to reach many connected services,Log in without any password at all,Store credentials on Amazon and Facebook,Use a government-run login system,A,1
+Which command do you run to view a device's IP configuration?,ping,tracert,ipconfig,netstat,C,1
+A driver is a small software program that does what?,Starts the operating system,Stores login credentials,Runs as a background process,Enables the OS and a device to communicate,D,1
+The process of starting an operating system is called what?,Booting,Installing,Uploading,Subscribing,A,1
+A daemon is best described as what?,The core of the operating system,A background process that starts at boot,A program that lets a device talk to the OS,A directory that maps Internet resources,B,1
+Which of these is a type of MEMORY?,SSD,USB flash drive,ROM,HDD,C,1
+Which of these is a type of STORAGE?,RAM,ROM,Flash ROM,Solid State Drive (SSD),D,1
+Why is RAM described as volatile?,It keeps data when the power is off,It loses its contents when the power is off,It only stores the operating system,It connects the computer to a network,B,1
+The CPU is best described as what?,The brain that executes instructions,Long-term file storage,A display connector,Temporary start-up memory,A,1
+Which connector carries BOTH video and audio in one cable?,VGA,RJ-45,HDMI,3.5mm audio jack,C,1
+A VGA port is used for what?,Wired networking,Charging a phone,Audio output only,Display (video) only,D,1
+Which connector is used to join a wired Ethernet network?,RJ-45,HDMI,Lightning,USB-C,A,1
+The Lightning connector is used with which products?,Android phones,Apple products,Digital cameras,Power banks,B,1
+Which of these is an INPUT device?,Monitor,Printer,Microphone,Speaker,C,1
+Which of these is an OUTPUT device?,Keyboard,Scanner,Microphone,Printer,D,1
+Which three functions do all operating systems share?,"Manage resources, provide a user interface, run applications","Gaming, email, and printing","Phone service, messaging, and security","Guarantee 100% hack-proof security",A,1
+A modem does what?,Connects your home to your ISP,Provides temporary memory,Connects multiple networks and forwards packets,Creates web pages,A,1
+A router does what?,Provides working memory,Connects multiple networks and forwards packets,Connects your home to your ISP,Maps names to addresses,B,1
+DNS is best described as what?,A company that connects you to the Internet,A text file that tracks your activity,A directory that maps Internet resources,A language used to build web pages,C,1
+What is the FIRST step when troubleshooting a lost Internet connection?,Contact your ISP,Perform a DNS check,Use ping or tracert,Check the hardware,D,1
+An IPv4 address that starts with 169 tells you what?,The device is not getting a valid IP from the router,The connection is working fine,The DNS server is down,The router needs a new cable,A,1
+Open source software is best described as what?,Owned by one company and sold commercially,Source code anyone can access and modify and generally free,Software that always includes paid support,Software that only runs from the Cloud,B,1
+What is the purpose of the Windows Taskbar?,Search for content inside a file,Browse the Internet,Launch programs and view open programs,Store your documents,C,1
+Which company develops the Android operating system?,Apple,Microsoft,Adobe,Google,D,1

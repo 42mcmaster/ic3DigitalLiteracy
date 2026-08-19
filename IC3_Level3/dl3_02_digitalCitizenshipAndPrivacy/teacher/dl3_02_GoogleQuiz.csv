@@ -1,0 +1,26 @@
+Question,Option A,Option B,Option C,Option D,Correct Answer,Points
+What does PII stand for?,Public Identity Index,Personally Identifiable Information,Private Internet Info,Protected Internal Info,B,1
+Which item is a DIRECT PII identifier by itself?,Grade level,Favorite color,Social Security number,T-shirt size,C,1
+Which is an INDIRECT identifier that only pinpoints someone in combination?,Date of birth,Passport number,Full email address,Driver's license number,A,1
+Harmless-looking data becoming identifying when stacked together describes the...,fair use rule,public domain,cookie policy,combination principle,D,1
+Which is the MOST sensitive PII?,First name alone,Social Security number,ZIP code alone,Job title,B,1
+"Besides formatting the hard drive, what should you do before selling a laptop?",Charge the battery fully,Remove the RAM,Deauthorize your software,Change the wallpaper,C,1
+Why is emptying the Recycle Bin not enough before selling a device?,It voids the warranty,Deleted files can still be recovered,It changes the file format,It uses too much memory,B,1
+What is the best way to keep email private at your workplace?,Send it from the work account,Delete cookies afterward,Make sure no one is watching,Don't use work equipment for anything personal,D,1
+Posting a true but offensive private fact about someone is which tort?,Publication of Private Facts,Misappropriation of Likeness,Trademark infringement,Fair Use,A,1
+Publishing someone's private information to harass them is called...,Spoofing,Phishing,Doxxing,Versioning,C,1
+Using someone's photo in an ad for your own business without permission is...,Publication of Private Facts,Misappropriation of Name/Likeness,Fair Use commentary,Public Domain use,B,1
+Writing a review of a public figure's book and including their author photo is generally...,doxxing,internet fraud,legal (news/commentary exemption),misappropriation,C,1
+Which scam uses fake emails or copycat websites to steal your credentials?,Formatting,Encryption,Versioning,Phishing,D,1
+A scam phone CALL pretending to be your bank is called...,Vishing,Smishing,Spoofing,Ransomware,A,1
+A phishing attempt delivered by SMS TEXT is called...,Vishing,Smishing,Spoofing,Doxxing,B,1
+A duplicate friend request from someone already on your list is a sign of...,Ransomware,Fair use,Spoofing,Smishing,C,1
+A pop-up demanding payment to release your computer is...,Multifactor authentication,Spoofing,Phishing,Internet fraud (ransomware),D,1
+Where should you report internet fraud or ransomware?,IC3 (Internet Crime Complaint Center),Your school librarian,The software publisher,The DMV,A,1
+Legitimate companies will NEVER ask for this by email.,Your first name,Your password or account number,Your ZIP code,Your email address,B,1
+Which action COMPROMISES your online privacy?,Logging out after each session,Using a unique password per site,Reusing one password across many accounts,Deleting cookies after browsing,C,1
+One of the most important privacy actions after browsing is to...,stay logged in,disable your firewall,reuse your password,delete your browser cookies,D,1
+Which pair creates TRUE multifactor authentication?,Password and fingerprint,Password and User ID,Password and username,Password and email,A,1
+A fingerprint is an example of which authentication factor?,Something you know,Something you have,Something you imagine,Something you smell,B,1
+"Requiring an account (name, address, DOB) to receive store discounts is...",phishing,internet fraud,normal and legal,doxxing,C,1
+"E-waste, the fastest-growing waste worldwide, contains recoverable amounts of...","gold, silver, and copper",helium and neon,uranium and lead,water and salt,A,1

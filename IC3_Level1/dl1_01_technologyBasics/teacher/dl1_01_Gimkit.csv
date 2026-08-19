@@ -1,0 +1,28 @@
+Question,Correct Answer,Incorrect Answer 1,Incorrect Answer 2,Incorrect Answer 3
+What is a web browser?,A software application that retrieves and presents information from the Web,The Internet itself,A search engine,A type of operating system
+Which is a benefit of Single Sign-On (SSO)?,You only need to remember one set of login details,It is government owned and operated,You can log in without any password,It stores your data on Facebook
+What does a driver do?,Enables the operating system and a device to communicate,Starts the operating system,Runs as a background process,Stores login credentials
+What is the boot process?,Starting an operating system and loading its drivers,A background multitasking process,A circuit board for networking,A directory that maps Internet resources
+What is a daemon?,A background process that starts at boot to support multitasking,A small program that lets a device talk to the OS,The core of the operating system,A device that connects networks
+What does an access token contain?,The security credentials for a login session,A markup language for web pages,Instructions to load the OS,The address of a web resource
+Which is a type of memory?,RAM,SSD,HDD,USB flash drive
+Which is a type of storage?,Solid State Drive (SSD),RAM,ROM,Flash ROM
+What is RAM best described as?,Volatile working memory used while the device runs,Long-term file storage,Non-volatile start-up memory,A networking connector
+What does ROM do?,Holds critical instructions to load the operating system,Stores your documents long-term,Provides temporary working memory,Connects a computer to a network
+What is the CPU?,The component that executes instructions,Temporary working memory,A long-term storage drive,A display connector
+Which connector carries both video and audio?,HDMI,VGA,RJ-45,3.5mm audio jack
+What is a VGA port used for?,Display only (video),Both video and audio,Wired network connection,Charging a phone
+What is an RJ-45 connector used for?,Connecting to a wired Ethernet network,Connecting a monitor,Charging Apple devices,Audio output
+Which connector is used with Apple products?,Lightning,Micro USB,VGA,RJ-45
+Which is an input device?,Microphone,Monitor,Printer,Speaker
+Which is an output device?,Printer,Keyboard,Scanner,Microphone
+Which are the three functions common to all operating systems?,"Manage resources, provide a user interface, run applications","Manage phone service, gaming, and security","Provide gaming, email, and printing","Guarantee 100% hack-proof security"
+What does a modem do?,Sends and receives information between your home and your ISP,Connects multiple networks and forwards packets,Enables a computer to join a network,Maps names to Internet addresses
+What does a router do?,Connects multiple networks and forwards packets between them,Connects your home to your ISP,Provides temporary memory,Creates web pages
+What does DNS do?,Maps the location of resources on the Internet,Connects users to the Internet,Tracks activity on a website,Creates web pages
+What is an ISP?,A company that connects users to the Internet,A directory that maps Internet resources,A wired network technology,A web page language
+What is the FIRST step when troubleshooting no Internet?,Check the hardware,Contact your ISP,Perform a DNS check,Use ping or tracert
+An IP address starting with 169 means what?,The device is not getting a valid IP from the router,The connection is working normally,DNS has failed,The router is off
+Open source software is best described as?,Source code anyone can access and modify and is generally free,Software owned by one company and sold commercially,Software that always has paid technical support,Software that only runs in the Cloud
+What is the purpose of the Windows Taskbar?,Launch programs or view programs that are currently open,Search for content inside a file,Browse the Internet,Store your files
+Which operating system is developed by Google?,Android,iOS,Windows,macOS

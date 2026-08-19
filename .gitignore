@@ -1,0 +1,34 @@
+# ======================================
+# OS FILES (Mac / Windows junk)
+# ======================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ======================================
+# GENERATED / LOCAL-ONLY CONTENT
+# (kept on disk, not pushed to GitHub)
+# ======================================
+
+# Student-facing exports built from the source units
+ic3ShareableVersions/
+
+# Raw GMetrix scrape transcripts + working analysis
+transcriptsOfScrapes/
+
+# ======================================
+# OFFICE TEMP FILES
+# ======================================
+~$*
+*.tmp
+
+# ======================================
+# EDITOR / TOOLING
+# ======================================
+.vscode/
+.ipynb_checkpoints/
+
+# ======================================
+# LOGS
+# ======================================
+*.log

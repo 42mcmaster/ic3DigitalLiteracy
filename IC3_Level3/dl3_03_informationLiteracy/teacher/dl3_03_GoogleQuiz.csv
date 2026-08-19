@@ -1,0 +1,25 @@
+Question,Option A,Option B,Option C,Option D,Correct Answer,Points
+Which Boolean operator narrows a search by requiring both terms?,AND,OR,NOT only,Tilde,A,1
+Which Boolean operator broadens a search by accepting either term?,AND,OR,NOT,Quotes,B,1
+Does the NOT operator broaden or narrow your results?,It broadens results,It has no effect,It narrows results,It sorts results,C,1
+"To broaden results, exclude words using NOT. This statement is...",True,Correct,Sometimes true,False,D,1
+What is the effect of adding another AND term to a query?,It narrows the results,It broadens the results,It has no effect,It reverses the order,A,1
+What do parentheses do in a search query?,Force an exact phrase,Nest terms to control logic,Exclude a word,Add synonyms,B,1
+In a nested query which part is evaluated first?,The final word,The NOT term,The part inside the parentheses,The first keyword,C,1
+Which query returns project manager jobs with SQL but not Spanish?,"""Project Manager"" AND SQL AND Spanish","""Project Manager"" AND NOT SQL AND Spanish","""Project Manager"" AND NOT (SQL OR Spanish)","""Project Manager"" AND SQL AND NOT Spanish",D,1
+The search Python OR Java OR C# returns pages containing what?,Any one of the words,All three words,Only the exact phrase,None of the words,A,1
+Which two operators make a search NARROWER?,OR and quotes,AND and NOT,OR and tilde,OR and NOT,B,1
+Which search engine simply lists website locations matching keywords?,TinEye,Shodan,Google,Shazam,C,1
+Which engine is a reverse image search reporting where an image appeared?,Shodan,Shazam,Google,TinEye,D,1
+Which engine searches internet-connected IoT devices like fridges and webcams?,Shodan,TinEye,Google,Shazam,A,1
+Which engine identifies music or TV shows from a short audio sample?,TinEye,Shazam,Shodan,Google,B,1
+Can Google verify whether a news posting is fake or misleading?,Yes it fact-checks news,Yes for trending stories,No it only lists matching websites,Only with quotes,C,1
+TinEye can report the first appearance of an image online. This is...,False,Only for video,Only for audio,True,D,1
+Which factor should you USE to judge a source's credibility?,The author's expertise and references,The number of likes,The trending speed,The share count,A,1
+When judging credibility which factor should you IGNORE?,Accessible references,How many people shared it,Author expertise,Use of local knowledge,B,1
+A left-wing bias favors which ideas?,Private ownership,Conservative ideas,Social equality and liberalism,No perspective,C,1
+A right-wing bias favors which ideas?,Revolutionary ideas,Social equality,No perspective,Free enterprise and private ownership,D,1
+"All internet stories have a neutral perspective. This statement is...",False,True,Correct,Always accurate,A,1
+Which tool hunts trending false stories fast?,TinEye,Lead Stories,Climate Feedback,Google,B,1
+Which tool is a scientist network fact-checking climate coverage?,Lead Stories,TinEye,Climate Feedback,Our.news,C,1
+When three sources disagree which one should you trust most?,The highest-ranked one,The most-liked one,The fastest trending one,The best-supported one,D,1
