@@ -165,7 +165,7 @@ Work you are creating lives in temporary memory until you **save** it to permane
 
 - The **Save** command writes your current changes to the existing file.
 - The **disk icon** in the **top-left corner** of the app is the fastest way to save.
-- Keyboard shortcut: **Ctrl + S** (Cmd + S on Mac).
+- Keyboard shortcut: **Ctrl + S**.
 
 > **Exam grounding:** "Click the feature that will save the changes you made to this document." → the **disk icon in the top-left corner**.
 

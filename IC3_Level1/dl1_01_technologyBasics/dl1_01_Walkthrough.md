@@ -18,15 +18,10 @@ You will need: the school desktop or laptop, and the Study Guide open in another
 
 Every computer can tell you exactly what operating system and version it has. Let's find it.
 
-**Guided steps (Windows):**
+**Guided steps:**
 1. Click the **Start** button, then the **Settings** gear.
 2. Go to **System**, then scroll down to **About**.
 3. Read the **Edition**, **Version**, and **Device specifications**.
-
-**Guided steps (Mac):**
-1. Click the **Apple menu** in the top-left corner.
-2. Choose **About This Mac**.
-3. Read the macOS name and version number.
 
 **What to notice:** The About page also lists your **Installed RAM** (memory) and your **Processor / chip** (the CPU). You are looking at two of the three core hardware parts right there in one window.
 
@@ -50,14 +45,10 @@ YOUR ANSWER:
 
 The exam constantly tests whether you can tell **memory** from **storage**. Let's see both numbers.
 
-**Guided steps (Windows):**
+**Guided steps:**
 1. Open **File Explorer** and click **This PC** on the left.
 2. Look at the drive under "Devices and drives" — it shows total size and free space. That is your **storage**.
 3. Now press **Ctrl + Shift + Esc** to open **Task Manager**, click **Performance**, and select **Memory**. That number is your **RAM**.
-
-**Guided steps (Mac):**
-1. Apple menu → **About This Mac** shows **Memory** (RAM).
-2. Click **Storage** (or **More Info → Storage**) to see your drive's capacity.
 
 **What to notice:** Storage is usually a much bigger number (hundreds of GB or more) than memory (often 8 or 16 GB). Storage keeps your files with the power off; RAM is erased every time the machine shuts down.
 
@@ -110,14 +101,10 @@ YOUR ANSWER:
 
 Now the networking piece. You are going to run the same command the exam's troubleshooting question is built around.
 
-**Guided steps (Windows):**
+**Guided steps:**
 1. Click **Start**, type `cmd`, and press **Enter** to open the Command Prompt.
 2. Type `ipconfig` and press **Enter**.
 3. Find the line labeled **IPv4 Address** and the line labeled **Default Gateway**.
-
-**Guided steps (Mac):**
-1. Open **Terminal** (Applications → Utilities → Terminal).
-2. Type `ifconfig` and press **Enter** (Mac's version of the command).
 
 **What to notice:** Your **IPv4 Address** is this computer's address on the network. The **Default Gateway** is your router — the door your traffic goes through to reach the Internet. If an IPv4 address starts with **169**, the machine did **not** get a valid address from the router.
 
@@ -154,7 +141,7 @@ YOUR ANSWER:
 
 Last stop: the software you use every day.
 
-**Guided steps (Windows):**
+**Guided steps:**
 1. Look at the **Taskbar** at the bottom of the screen. Notice which programs are pinned and which are currently open.
 2. Open your **web browser**, then open the three-dot menu (…) in the top-right and find **Settings → Privacy & Security**.
 3. Open a **new Incognito / InPrivate window** and notice the message about what is *not* being saved.

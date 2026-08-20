@@ -90,13 +90,13 @@ These key-to-result matches are tested directly.
 
 ### 1.7 Editing shortcut keys
 
-| Shortcut (Windows / Mac) | Action |
+| Shortcut | Action |
 |---|---|
-| **Ctrl+C / Cmd+C** | Copy |
-| **Ctrl+X / Cmd+X** | Cut |
-| **Ctrl+V / Cmd+V** | Paste |
-| **Ctrl+A / Cmd+A** | Select All text |
-| **Ctrl+P / Cmd+P** | **Print** |
+| **Ctrl+C** | Copy |
+| **Ctrl+X** | Cut |
+| **Ctrl+V** | Paste |
+| **Ctrl+A** | Select All text |
+| **Ctrl+P** | **Print** |
 
 > **Exam grounding:** Common traps — **Ctrl+P is Print, not Paste** (paste is Ctrl+V), and **Ctrl+E is not "end of document."** Know Ctrl+X = Cut and Ctrl+A = Select All cold.
 

@@ -16,7 +16,7 @@ Total: 40 points. Answers will vary in wording; award credit for correct concept
 
 **W3.** 1→B (`site:` limits to one site/domain); 2→C (minus removes a word); 3→D (`filetype:` limits to a file type); 4→A (quotes = exact phrase).
 
-**W4.** **Ctrl + F** (Cmd + F on Mac) opens Find. After typing a word and pressing Enter, every match on the page is **highlighted** and counted, and arrows let you jump between matches. Ctrl+F searches only the open page, not the whole web.
+**W4.** **Ctrl + F** opens Find. After typing a word and pressing Enter, every match on the page is **highlighted** and counted, and arrows let you jump between matches. Ctrl+F searches only the open page, not the whole web.
 
 ---
 

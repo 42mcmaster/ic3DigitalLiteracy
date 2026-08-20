@@ -110,7 +110,7 @@ Finding the right page is only half the job. Now find the right *spot* on the pa
 
 ### 4.1 The Find Tool — Ctrl + F
 
-- Press **Ctrl + F** (Windows) or **Cmd + F** (Mac) to open **Find.**
+- Press **Ctrl + F** to open **Find.**
 - Type the word or phrase you want; every match is **highlighted** and counted ("1 of 8").
 - Use the arrows to jump between matches.
 - Works in browsers, Microsoft Word, PDFs, and most apps.
@@ -118,7 +118,7 @@ Finding the right page is only half the job. Now find the right *spot* on the pa
 
 ### 4.2 Searching the Contents of Files
 
-- The **Search box** in **File Explorer** (Windows) or **Finder** (Mac) can find content *inside* files stored on your computer.
+- The **Search box** in **File Explorer** can find content *inside* files stored on your computer.
 - A web browser such as Safari or Internet Explorer **cannot** search an *unopened* file on your hard drive.
 - Random users on the internet **cannot** locate the content of files stored on your computer — unless they've hacked it.
 
@@ -298,7 +298,7 @@ Breakdown:
 - **Relevant result** — a result that contains keywords connected to your topic.
 - **Reverse image search** — a tool (TinEye, Google Images) that finds where a photo originally came from.
 - **Ctrl + F (Find)** — shortcut that searches for a word *within the open page or document.*
-- **File Explorer / Finder Search box** — searches the contents of files stored on your own computer.
+- **File Explorer Search box** — searches the contents of files stored on your own computer.
 - **URL (Uniform Resource Locator)** — the address identifying a resource's location on the web.
 - **Copyright** — a creator's legal right to control how their work is copied and used; exists the moment work is in tangible form; no registration required.
 - **Life + 70 years** — the length of copyright for works created after Jan 1, 1978.
@@ -318,5 +318,5 @@ Breakdown:
 ## IC3 OBJECTIVES COVERED
 
 - **3.1 — Use and refine criteria for online searches.** Sections 2, 3 (keywords, quotes and operators, relevant vs. irrelevant results, judging trustworthy sources, reverse image search, research planning).
-- **3.2 — Understand methods for searching within digital content.** Section 4 (Ctrl + F / Find, File Explorer & Finder Search box, the URL).
+- **3.2 — Understand methods for searching within digital content.** Section 4 (Ctrl + F / Find, File Explorer Search box, the URL).
 - **3.3 — Understand copyright and licensing restrictions for digital content.** Sections 5, 6, 7, 8 (copyright basics and duration, public domain, Fair Use, Creative Commons licenses, attribution/referencing, citations and retrieval statements).

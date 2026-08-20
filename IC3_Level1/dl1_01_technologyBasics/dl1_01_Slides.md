@@ -79,7 +79,7 @@ Benefits:
 
 **Clear browser data — in order:**
 1. Click the three-dot menu (…)
-2. Settings (PC) / Options (Mac)
+2. Settings
 3. Privacy & Security
 4. Choose what to clear
 

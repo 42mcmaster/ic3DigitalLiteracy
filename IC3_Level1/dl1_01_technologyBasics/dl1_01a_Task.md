@@ -19,8 +19,8 @@ These first two are done with you so you can see what a full-credit answer looks
 
 ```
 YOUR ANSWER:
-Memory: RAM, ROM, Flash ROM
-Storage: SSD, HDD, USB Flash Drive
+Memory: 
+Storage: 
 ```
 
 **Example 2 — Now you try.** In one sentence, explain the difference between memory and storage using the words *temporary* and *power off*.
@@ -42,8 +42,8 @@ Terms: **Driver, Boot, Daemon, Kernel, Access Token**
 
 Definitions:
 - A. Contains the security credentials for a login session and identifies the user, their groups, and their privileges.
-- B. A small software program that enables the operating system and a device to communicate.
-- C. The process of starting an operating system, during which drivers are loaded.
+- B. A small software program that enables the operating system and a device (hardware) to communicate.
+- C. The process of starting up an operating system, during which drivers are loaded.
 - D. Starts at boot time and runs as a background process to support multitasking.
 - E. The core of the operating system that manages memory, the CPU, and hardware-software communication.
 

@@ -72,7 +72,7 @@ You found a great page — but it's 4,000 words long and you only need the part 
 
 1. Open any long article in your browser (for example, a Wikipedia page on "Yellowstone" or the NPS earthquakes page).
 
-2. Press **Ctrl + F** (Windows) or **Cmd + F** (Mac). A small search box appears, usually in the top-right corner.
+2. Press **Ctrl + F**. A small search box appears, usually in the top-right corner.
 
 3. Type a keyword — try `magma`.
 
@@ -82,7 +82,7 @@ You found a great page — but it's 4,000 words long and you only need the part 
 
 **What to notice:** Ctrl + F searches *within the page you already have open* — it is not a new web search. It's the single fastest way to check whether a page even mentions your topic before you commit to reading it.
 
-**What to notice:** The same Ctrl + F trick works in Microsoft Word, in PDFs, and in most apps. Meanwhile, the **Search box in File Explorer (Windows) or Finder (Mac)** can search the *contents of files* on your own computer — a different, but related, tool.
+**What to notice:** The same Ctrl + F trick works in Microsoft Word, in PDFs, and in most apps. Meanwhile, the **Search box in File Explorer** can search the *contents of files* on your own computer — a different, but related, tool.
 
 ### Reflection
 

@@ -104,7 +104,7 @@ You're saving a new draft every 30 minutes and you need to email the whole set t
 1. Save three versions of a document using a real convention:
    `report_draft1.docx`, `report_draft2.docx`, `report_FINAL.docx`
 2. Put all three in one folder.
-3. Select all three, right-click, and choose **Send to → Compressed (zipped) folder** (Windows) or **Compress** (Mac).
+3. Select all three, right-click, and choose **Send to → Compressed (zipped) folder**.
 4. Notice the new single file ends in **.zip** and is **smaller** than the three files added together.
 5. Rename the zip clearly: `report_all_drafts_2026-08-05.zip`
 

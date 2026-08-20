@@ -150,13 +150,13 @@ Both speed up typing — but one *fixes* and one *predicts and finishes*.
 
 # The Copy/Paste Family
 
-| Shortcut (Win / Mac) | Action |
+| Shortcut | Action |
 |---|---|
-| **Ctrl+C / Cmd+C** | Copy |
-| **Ctrl+X / Cmd+X** | Cut |
-| **Ctrl+V / Cmd+V** | Paste |
-| **Ctrl+A / Cmd+A** | Select All |
-| **Ctrl+P / Cmd+P** | **Print** (not paste!) |
+| **Ctrl+C** | Copy |
+| **Ctrl+X** | Cut |
+| **Ctrl+V** | Paste |
+| **Ctrl+A** | Select All |
+| **Ctrl+P** | **Print** (not paste!) |
 
 > Trap: **Ctrl+P is Print**, not Paste. Paste is **Ctrl+V**.
 

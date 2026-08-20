@@ -152,7 +152,7 @@ Normally your browser stores the addresses of sites you visit, cookies that trac
 
 ### 4.4 Limiting tracking
 
-- **Clear** your browser cache, cookies, and history. Steps on most browsers: **click the ⋯ (three-dot) menu → Settings (or Options on Mac) → Privacy & Security → choose which settings to clear.**
+- **Clear** your browser cache, cookies, and history. Steps on most browsers: **click the ⋯ (three-dot) menu → Settings → Privacy & Security → choose which settings to clear.**
 - Use an **anti-tracking browser extension** — it protects your online anonymity by preventing your browsing activity from being tracked. It **blocks cookies** and protects you from tracking and **malvertising**.
 - Browse in **private mode** for sensitive sessions.
 

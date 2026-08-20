@@ -48,7 +48,7 @@ Right now your document only exists in the computer's temporary memory. If the p
 
 1. Look at the **top-left corner** of the app. Find the small **disk icon** (a floppy disk shape). That is **Save**.
 2. Hover over it — the tooltip says "Save."
-3. The keyboard shortcut is **Ctrl + S** (Cmd + S on Mac).
+3. The keyboard shortcut is **Ctrl + S**.
 
 **What to notice:** On the IC3 exam, when a question shows a toolbar and asks "click the feature that saves your changes," the answer is the **disk icon in the top-left corner**.
 

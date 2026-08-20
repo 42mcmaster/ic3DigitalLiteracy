@@ -141,7 +141,7 @@ Finding the right page is only half the job. Now find the right *spot* on the pa
 
 - Long articles waste time if you read every word.
 - Every browser and document app has a **Find** tool.
-- The shortcut is **Ctrl + F** (Windows) or **Cmd + F** (Mac).
+- The shortcut is **Ctrl + F**.
 
 ---
 
@@ -163,7 +163,7 @@ Works in browsers, Word, PDFs, and most apps. This is the fastest way to check w
 
 On your own computer, you can search the *contents* of files.
 
-- The **Search box** in **File Explorer** (Windows) or **Finder** (Mac) can find text *inside* files.
+- The **Search box** in **File Explorer** can find text *inside* files.
 - A web browser like Safari or Internet Explorer **cannot** search unopened files on your hard drive.
 - Random people on the internet **cannot** read the files on your computer (unless they've hacked it).
 

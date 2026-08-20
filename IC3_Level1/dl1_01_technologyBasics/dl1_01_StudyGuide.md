@@ -49,7 +49,7 @@ Things that are **not** true about SSO: it is not government owned, it does not 
 To clear browser data on most browsers, the steps are, in order:
 
 1. Click the three-dot menu (…) in the upper-right corner of the browser.
-2. Select **Settings** (PC) or **Options** (macOS).
+2. Select **Settings**.
 3. Select **Privacy & Security**.
 4. Choose which browser settings to clear (cache, cookies, history).
 

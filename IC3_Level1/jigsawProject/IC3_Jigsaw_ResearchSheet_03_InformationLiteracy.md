@@ -40,11 +40,11 @@
 
 ## Part 2 — Searching Within Content (Objective 3.2)
 
-**10.** Once you're on the right page, press ______________ + ______________ (Windows) or Cmd + F (Mac) to open **Find** and jump straight to a word on that page. Every match gets ______________ and counted ("1 of 8").
+**10.** Once you're on the right page, press ______________ + ______________ to open **Find** and jump straight to a word on that page. Every match gets ______________ and counted ("1 of 8").
 
 **11.** **Big trap — get this right:** Ctrl + F searches **only** ______________________________________ — it is *not* a new web search.
 
-**12.** To find content *inside* files stored **on your own computer**, use the ______________ ______________ in File Explorer (Windows) or Finder (Mac). A random person on the internet **cannot** find the content of files on your computer — unless they've ______________ it.
+**12.** To find content *inside* files stored **on your own computer**, use the ______________ ______________ in File Explorer. A random person on the internet **cannot** find the content of files on your computer — unless they've ______________ it.
 
 **13.** The **URL (Uniform Resource ______________)** is the *address* that identifies the location of information on the web. It appears in the browser's ______________ ______________ at the top, and you'll need the exact one later for your ______________.
 

@@ -53,7 +53,7 @@ Locking your screen protects your open work and accounts when you step away. **M
 
 **Guided steps — lock screen:**
 
-1. Lock your computer right now: press **Windows key + L** (on a Mac, **Control + Command + Q**). Your session stays open behind the lock.
+1. Lock your computer right now: press **Windows key + L**. Your session stays open behind the lock.
 2. Sign back in. Notice you needed your PIN, password, or fingerprint — that's the lock doing its job.
 3. Open **Settings → Accounts → Sign-in options**. Find where you set how quickly the device locks itself when idle, and which sign-in methods (PIN, password, fingerprint, face) are allowed.
 
