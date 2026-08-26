@@ -37,4 +37,4 @@ transcriptsOfScrapes/
 # ======================================
 # TEACHER FILES
 # ======================================
-teacher/
+**/teacher/
