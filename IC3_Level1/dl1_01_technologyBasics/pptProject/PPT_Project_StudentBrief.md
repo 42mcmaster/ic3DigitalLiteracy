@@ -4,11 +4,11 @@
 
 ---
 
-## Your mission
+## Your job
 
-Your team gets **one sub-lesson** from Lesson 01: Technology Basics (01a through 01f). The slides I gave you for that sub-lesson are *bare bones* — just the exam facts. Your job is to rebuild them as **real PowerPoint slides**: same must-know facts, but expanded, explained, illustrated, and presented like you actually understand them. Because you will.
+Your team gets **one sub-lesson** from Lesson 01: Technology Basics (01a through 01f). The slides I gave you for that sub-lesson are *bare bones* — just the exam facts. Your job is to rebuild them as **real PowerPoint slides**: same must-know facts, but expanded, explained, illustrated, and presented like you actually understand them. 
 
-At the end, all six decks get combined into **one class study deck** for the IC3 Level 1 exam. If your slides are weak, the whole class studies weak slides. No pressure.
+At the end, all six decks get combined into **one class study deck** for the IC3 Level 1 exam.
 
 This is also your **first PowerPoint project**. Every slide has specific PowerPoint skills you must use — these are real skills from the Microsoft Office Specialist (MOS) PowerPoint certification, so you're starting that path too.
 
@@ -40,25 +40,25 @@ These match the demos we'll do in class — nothing here you won't be shown firs
 
 ## The content rules
 
-- **Packet facts must be exact.** Your Study Guide is the source of truth for definitions and terms — the IC3 exam tests these *precisely*. Don't "improve" a definition until it's wrong.
+- **Packet facts must be exact.** Your Study Guide is the source of accurate information for definitions and terms — the IC3 exam tests these terms so don't "improve" / change a definition.
 - **In your own words everywhere else.** Explanations, examples, and your go-deeper slide content should sound like you, not like a copy-paste.
-- **Go-deeper facts need a credible source** — a real organization or news site, with an author or a date you can point to. It goes on your Sources slide.
+- **Go-deeper facts need a credible source** — a legitimate organization or news site, with an author or a date you can point to. It goes on your Sources slide.
 - **Slides are cue cards, not essays.** Short phrases on the slide; the full explanation comes out of your mouth when you present.
 
 ## Presenting
 
 Your team presents your 4 content slides to the class (~4–5 minutes). **Every team member talks.** End with your quiz question: ask the class, take answers, *then* click to reveal — that's what the animation is for.
 
-While other teams present, you're not off duty: their slides are your study material for the Lesson 01 quiz and the IC3 exam. Take notes.
+While other teams present, you'll want to pay attention to their slides - this is your study material IC3 exam. Take notes.
 
-## How you're graded (50 points)
+## How you're graded 
 
-| What | Points |
-|---|---|
-| Must-include facts: all present and exactly correct | 15 |
-| Go-deeper research: done, credible source, explained in your own words | 10 |
-| PowerPoint requirements: all 9, checked one by one | 15 |
-| Presentation: every member spoke, quiz moment ran properly | 5 |
-| Sources slide complete (facts + images) | 5 |
+| What | 
+|---|
+| Must-include facts: all present and exactly correct 
+| Go-deeper research: done, credible source, explained in your own words |
+| PowerPoint requirements: all 9, checked one by one |
+| Presentation: every member spoke, quiz moment ran properly |
+| Sources slide complete (facts + images) | 
 
-*Your deck joins the class study deck only after it passes the fact check. Errors come back to you for fixes — the class doesn't study wrong answers.*
+
